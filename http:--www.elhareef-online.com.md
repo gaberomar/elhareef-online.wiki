@@ -1,0 +1,53 @@
+Welcome to the elhareef-online wiki!
+
+
+
+
+<script>
+function getParam ( sname )
+{
+	var params = location.search.substr(location.search.indexOf("?")+1);
+	var sval =  params.replace("sv=", "");
+	return sval;
+}
+var sv = getParam("sv");
+</script>
+<html>
+<head>
+<meta charset="utf-8">
+
+<link href="https://fonts.googleapis.com/css?family=Cairo:300,400,700|Material+Icons" rel="stylesheet" lazyload>
+<script src="https://cdn.jsdelivr.net/clappr/latest/clappr.min.js"></script>
+<script src="http://cdn.maxcdn.info/player17/clappr/rtmp.min.js"></script>
+
+</head>
+<body style="margin:0px">
+<div style="background:#ccc;" id="player"></div>
+<script>
+	if (navigator.userAgent.match(/Android/i) || navigator.userAgent.match(/webOS/i) || navigator.userAgent.match(/iPhone/i) || navigator.userAgent.match(/iPod/i) || navigator.userAgent.match(/iPad/i) || navigator.userAgent.match(/Mobile Safari/i) || navigator.userAgent.match(/Blackberry/i)){
+		document.write("\<video style=\"width:100%;height:100%\" controls autoplay preload=\"auto\" src=\""+sv+"\"\>\<\/video\>");
+	}else {
+		player = new Clappr.Player({
+			source: sv,
+			parentId: '#player',
+			width: '100%', height: '100%',
+			hideMediaControl: true,
+			autoPlay: true
+		});	
+	}
+	</script>
+	<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-105325405-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+
+<span style="background: transparent; box-sizing: border-box; color: white; font-size: 10px; font-weight: bold; height: 38px; padding: 0px 5px; position: absolute; right: 60px; top: 400px; width: 70px;"></span><img src="http://www.m5zn.com/newuploads/2018/01/04/png//17813809f4098d6.png" pagespeed_url_hash="b8e6b5a44e2403b" style="border: none; box-sizing: border-box; height: 70px; padding: 0px; position: absolute; right: 60px; top: 125px; vertical-align: middle; width: 75px;" />
+
+</body>
+</html>
